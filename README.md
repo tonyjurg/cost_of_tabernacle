@@ -131,7 +131,7 @@ The published page includes a public-domain Holman Bible tabernacle illustration
 
 ## Disclosure
 
-This code in this repository was developed with assistance from OpenAI Codex.
+This repository was developed with assistance from OpenAI Codex, including code changes and security reviews.
 
 ## Feedback and Suggestions
 
